@@ -651,6 +651,12 @@
           "part": 17,
           "title": "Книга Намаза",
           "audio_url": "https://github.com/khsch5912-ai/audioTG/releases/download/lesson_105_1794052774/lesson_105.mp3"
+        },
+        {
+          "id": 128,
+          "part": 18,
+          "title": "Книга Намаза",
+          "audio_url": ""
         }
       ]
     }
