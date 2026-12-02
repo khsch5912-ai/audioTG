@@ -663,6 +663,12 @@
           "part": 19,
           "title": "Книга Намаза",
           "audio_url": "https://github.com/khsch5912-ai/audioTG/releases/download/lesson_129_1795875639/lesson_129.mp3"
+        },
+        {
+          "id": 142,
+          "part": 20,
+          "title": "Книга похорон",
+          "audio_url": ""
         }
       ]
     }
