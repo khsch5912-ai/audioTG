@@ -1065,6 +1065,14 @@
       "part": 41,
       "audio_url": "https://github.com/khsch5912-ai/audioTG/releases/download/lesson_163_1796216610/lesson_163.mp3",
       "created_at": "2026-12-02T12:20:38.152685"
+    },
+    {
+      "id": 164,
+      "book_id": 7,
+      "lesson_title": "Книга очищения",
+      "part": 1,
+      "audio_url": "",
+      "created_at": "2026-12-03T11:34:45.239995"
     }
   ]
 }
